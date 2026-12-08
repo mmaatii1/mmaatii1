@@ -1,16 +1,9 @@
 
   
 
-### <div align="center">I'm Mateusz, An IT student who's trying to get as much knowledge as he can 🚀</div>  
+### <div align="center">I'm Mateusz, Your daddy</div>  
   
 
-- 🌱 I’m currently learning **.NET environment**
-  
-
-- 📫 How to reach me **mateusz.szreder00@gmail.com**
-  
-
-<br/>  
 
 ## Connect with me  
 <div align="center">
